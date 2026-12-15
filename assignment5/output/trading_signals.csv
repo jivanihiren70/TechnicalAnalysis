@@ -1,0 +1,6 @@
+"Symbol","BuySignals","SellSignals","LastSignal","LastSignalDate"
+"AAPL",11,12,"Sell","2026-12-01"
+"MSFT",9,10,"Sell","2026-11-10"
+"GOOGL",11,10,"Buy","2026-11-23"
+"AMZN",9,10,"Sell","2026-11-19"
+"TSLA",17,16,"Buy","2026-11-27"
